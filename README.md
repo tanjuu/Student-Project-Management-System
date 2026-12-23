@@ -34,6 +34,7 @@ The Student Project Management System is a web-based application developed using
 
 ## Project Author
 Tanjin Islam Naher
+Farhana Rahman Mithila
 
 ## Department
 Computer Science and Engineering
