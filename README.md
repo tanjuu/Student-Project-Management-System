@@ -32,9 +32,9 @@ The Student Project Management System is a web-based application developed using
 3. Run the application using the provided instructions.
 4. Open the local application in your browser.
 
-## Project Author
-Tanjin Islam Naher
-Farhana Rahman Mithila
+## Project Authors
+1. Tanjin Islam Naher
+2. Farhana Rahman Mithila
 
 ## Department
 Computer Science and Engineering
